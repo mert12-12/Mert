@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "dev.mert.light.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["EntityMixin", "GameRendererMixin", "MinecraftMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

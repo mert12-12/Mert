@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "light",
+	"version": "${version}",
+	"name": "light",
+	"description": "Menzildeki oyuncular mor parlar, can azalinca uyari, hasarda sarsinti yok.",
+	"authors": ["Mert"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": { "client": ["dev.mert.light.LightClient"] },
+	"mixins": ["light.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
